@@ -64,11 +64,12 @@ Add any or all of the servers below to your `mcp.json` / `claude_desktop_config.
     },
     "proxme-freight-rate-carrier-bridge": {
       "url": "proxme--freight-rate-carrier-bridge.apify.actor/mcp?token=YOUR_APIFY_TOKEN"
+    },
+    "proxme-agent-trust-registry-mcp": {
+      "url": "proxme--agent-trust-registry-mcp.apify.actor/mcp?token=YOUR_APIFY_TOKEN"
     }
   }
 }
-```
-
 ---
 
 ## Python Quickstart & Machine-Readable Discovery
