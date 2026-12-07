@@ -25,6 +25,10 @@ Zero local installation required—prepend `https://` and append `?token=YOUR_AP
 - **E-Commerce Return & Warranty Decoder (`proxme/return-policy-decoder`)**
   - **MCP Endpoint:** `proxme--return-policy-decoder.apify.actor/mcp`
   - **Capability:** Extracts return windows, restocking fees, free return shipping, and warranty terms into structured JSON.
+  - **Shared Cross-Agent Trust & Prompt-Injection Registry (`proxme/agent-trust-registry-mcp`)**
+  - **MCP Endpoint:** `proxme--agent-trust-registry-mcp.apify.actor/mcp`
+  - **Capability:** Persistent cross-agent reputation blacklist, DNS/spoof checks, and prompt-injection defense for URLs, domains, emails, and MCP endpoints.
+
 
 ### 4. SMB Voice AI & Freight Logistics Operations
 - **Field-Service & Clinic CRM Bridge (`proxme/field-service-crm-bridge`)**
