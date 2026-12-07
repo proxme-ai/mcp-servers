@@ -32,6 +32,12 @@ Zero local installation required—connect directly via Streamable HTTP (`POST /
    - **MCP Endpoint:** `proxme--freight-rate-carrier-bridge.apify.actor/mcp`
    - **Apify Store:** `https://apify.com`
    - **Capability:** Quotes U.S. truckload spot rates (Dry Van, Reefer, Flatbed), fuel surcharges, and verifies FMCSA USDOT status.
+  
+6. **SEC EDGAR Filing & XBRL Financial Signal Server (`proxme/sec-filing-signal-mcp`)**
+   - **MCP Endpoint:** `proxme--sec-filing-signal-mcp.apify.actor/mcp`
+   - **Apify Store:** `https://apify.com`
+   - **Capability:** Queries official U.S. SEC EDGAR JSON APIs in real time for latest 10-K, 10-Q, 8-K, Form 4 insider filings, and verified XBRL revenue, net income, and cash metrics.
+
 
 ---
 
