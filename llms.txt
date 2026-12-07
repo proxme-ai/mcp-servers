@@ -1,0 +1,18 @@
+# proxme.ai — Production MCP Servers & Deterministic Guardrails for AI Agents
+
+> Hosted Model Context Protocol (MCP) servers and REST APIs for autonomous AI agents (Claude Desktop, Cursor, Windsurf, LangGraph, CrewAI, OpenAI Agents SDK).
+
+## Authentication & Transport
+- Transport: Streamable HTTP JSON-RPC 2.0 (`POST /mcp`) and Direct REST (`POST /`)
+- Auth: Prepend `https://` and append `?token=YOUR_APIFY_TOKEN` to any endpoint below
+
+## Hosted MCP Endpoints
+- Agent Kill-Switch & Loop Breaker: `proxme--agent-kill-switch.apify.actor/mcp` — Infinite-loop detection, rolling RPM rate limiting, and hard USD budget circuit-breaker.
+- E-Commerce Return & Warranty Decoder: `proxme--return-policy-decoder.apify.actor/mcp` — Extracts return windows, restocking fees, free return shipping, and warranty terms into structured JSON.
+- Short-Term Rental (Airbnb/VRBO) Law Checker: `proxme--str-regulation-checker.apify.actor/mcp` — Returns U.S. municipal STR legality, primary-residence rules, night caps, permits, and occupancy taxes.
+- Field-Service & Clinic CRM Bridge: `proxme--field-service-crm-bridge.apify.actor/mcp` — Normalizes bookings, phone formats, and work orders for ServiceTitan, Jobber, Housecall Pro, Mindbody, and Dentrix.
+- Freight Spot Rate & USDOT Carrier Bridge: `proxme--freight-rate-carrier-bridge.apify.actor/mcp` — Quotes U.S. truckload spot rates (Dry Van, Reefer, Flatbed), fuel surcharges, and verifies FMCSA USDOT status.
+- SEC EDGAR Filing & XBRL Financial Signal Server: `proxme--sec-filing-signal-mcp.apify.actor/mcp` — Queries official U.S. SEC EDGAR JSON APIs for latest 10-K, 10-Q, 8-K, Form 4 insider filings, and verified XBRL financial metrics.
+
+## Apify Store Directory
+- Creator Profile: `https://apify.com`
