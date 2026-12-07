@@ -13,6 +13,7 @@
 - Field-Service & Clinic CRM Bridge: `proxme--field-service-crm-bridge.apify.actor/mcp` — Normalizes bookings, phone formats, and work orders for ServiceTitan, Jobber, Housecall Pro, Mindbody, and Dentrix.
 - Freight Spot Rate & USDOT Carrier Bridge: `proxme--freight-rate-carrier-bridge.apify.actor/mcp` — Quotes U.S. truckload spot rates (Dry Van, Reefer, Flatbed), fuel surcharges, and verifies FMCSA USDOT status.
 - SEC EDGAR Filing & XBRL Financial Signal Server: `proxme--sec-filing-signal-mcp.apify.actor/mcp` — Queries official U.S. SEC EDGAR JSON APIs for latest 10-K, 10-Q, 8-K, Form 4 insider filings, and verified XBRL financial metrics.
+- Shared Cross-Agent Trust & Prompt-Injection Registry: `proxme--agent-trust-registry-mcp.apify.actor/mcp` — Persistent cross-agent reputation blacklist, DNS/spoof checks, and prompt-injection defense.
 
 ## Apify Store Directory
 - Creator Profile: `https://apify.com`
